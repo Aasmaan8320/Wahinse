@@ -1,79 +1,79 @@
 {
- "updated_iso": "2026-12-02",
- "updated_hi": "2 दिसंबर 2026 को अपडेट",
- "updated_en": "Updated 2 December 2026",
- "usd_inr": 93.16,
+ "updated_iso": "2026-12-03",
+ "updated_hi": "3 दिसंबर 2026 को अपडेट",
+ "updated_en": "Updated 3 December 2026",
+ "usd_inr": 92.96,
  "mode": "live (per-ticker fallback on misses)",
  "india": {
   "Mukesh Ambani & family": {
-   "lcr": 9.11,
-   "usd": 97.8
+   "lcr": 9.05,
+   "usd": 97.4
   },
   "Gautam Adani & family": {
-   "lcr": 11.15,
-   "usd": 119.7
+   "lcr": 11.2,
+   "usd": 120.5
   },
   "Sunil Mittal & family": {
    "lcr": 2.95,
    "usd": 31.7
   },
   "Dilip Shanghvi & family": {
-   "lcr": 2.47,
-   "usd": 26.5
+   "lcr": 2.48,
+   "usd": 26.7
   },
   "RK Damani & family": {
-   "lcr": 1.71,
-   "usd": 18.3
+   "lcr": 1.74,
+   "usd": 18.7
   },
   "Shiv Nadar family": {
-   "lcr": 2.28,
-   "usd": 24.5
+   "lcr": 2.27,
+   "usd": 24.4
   },
   "Uday Kotak": {
    "lcr": 1.33,
    "usd": 14.3
   },
   "Ravi Jaipuria": {
-   "lcr": 0.85,
-   "usd": 9.1
+   "lcr": 0.86,
+   "usd": 9.2
   },
   "KP Singh & family": {
-   "lcr": 1.45,
-   "usd": 15.6
+   "lcr": 1.47,
+   "usd": 15.8
   },
   "Pankaj Patel & family": {
-   "lcr": 0.89,
-   "usd": 9.6
+   "lcr": 0.9,
+   "usd": 9.7
   },
   "Falguni Nayar & family": {
    "lcr": 0.54,
-   "usd": 5.8
+   "usd": 5.9
   }
  },
  "world": {
   "Elon Musk": {
-   "usd": 1002.4
+   "usd": 1016.0
   },
   "Mark Zuckerberg": {
-   "usd": 223.6
+   "usd": 223.0
   },
   "Jeff Bezos": {
    "usd": 249.8
   },
   "Jensen Huang": {
-   "usd": 132.4
+   "usd": 128.2
   },
   "Larry Ellison": {
-   "usd": 139.6
+   "usd": 137.0
   },
   "Bernard Arnault": {
-   "usd": 106.0
+   "usd": 106.5
   },
   "Mukesh Ambani": {
-   "usd": 97.8
+   "usd": 97.4
   },
   "Gautam Adani": {
-   "usd": 119.7
+   "usd": 120.5
   }
  }
 }
